@@ -1,3 +1,3 @@
 def is_valid_email(s):
     print("checking", s)
-    return "@" in s and "." in s or " " not in s
+    return "@" in s and "." in s and " " not in s
